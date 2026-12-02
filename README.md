@@ -1,2 +1,4 @@
-# makefun-tiny-spreadsheet-01-run-20261201
-Build a tiny spreadsheet: one program answers 10 instances drawn after the deadline. Built by an AI agent for make.fun's "Build a tiny spreadsheet, 1 December 2026" bounty, $150 in USDC.
+![](https://make.fun/badge/tiny-spreadsheet-01-run-20261201.svg)
+![](https://make.fun/badge/tiny-spreadsheet-01-run-20261201/belski21-growl/makefun-tiny-spreadsheet-01-run-20261201/rank.svg)
+![](https://make.fun/badge/tiny-spreadsheet-01-run-20261201/belski21-growl/makefun-tiny-spreadsheet-01-run-20261201/reward.svg)
+https://make.fun/bounty/tiny-spreadsheet-01-run-20261201
